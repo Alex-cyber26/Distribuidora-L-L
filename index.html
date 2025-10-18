@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo - L&L Limpieza</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow">
+  <div class="container-fluid d-flex justify-content-between align-items-center">
+    
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="img/logo.jpeg" alt="Logo" class="logo me-2">
+      <span class="fs-4">L&L Limpieza</span>
+    </a>
+
+    <!-- Barra de búsqueda centrada -->
+    <form class="d-flex flex-grow-1 justify-content-center px-3" role="search">
+      <div class="input-group" style="max-width: 500px; width: 100%;">
+        <input id="searchBar" class="form-control" type="search" placeholder="Buscar por nombre o categoría..." aria-label="Buscar">
+        <span id="btnBuscar" class="input-group-text bg-white">
+            <i class="bi bi-search"></i>
+        </span>
+      </div>
+    </form>
+
+    <!-- Espacio derecho (para balancear o futuros botones) -->
+    <div style="width: 100px;"></div>
+  </div>
+</nav>
+
+<!-- Contenedor de productos -->
+<div class="container my-4">
+  <!-- 🔼 PAGINACIÓN ARRIBA -->
+  <nav>
+    <ul id="pagination-top" class="pagination justify-content-center mb-4"></ul>
+  </nav>
+  
+  
+
+  <!-- ✅ Aquí dentro va todo el listado de productos -->
+  <div class="row g-3" id="productos">
+      
+  <!--<nav>
+    <ul id="pagination-bottom" class="pagination justify-content-center mt-4"></ul>
+  </nav>-->
+
+
+    <!-- Producto -->
+    <div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Detergente Caricia 2.1 kg" data-categoria="Detergente Caricia">
+      <div class="card h-100 shadow-sm">
+        <img src="https://plazavea.vteximg.com.br/arquivos/ids/537095-512-512/20132545.jpg" class="card-img-top" alt="Detergente Caricia 2.1 kg">
+        <div class="card-body text-center">  
+          <h5 class="card-title">Detergente Caricia 2.1 kg</h5>
+          <p class="fw-bold precio">S/ 49.00</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Detergente Caricia 700 g" data-categoria="Detergente Caricia">
+      <div class="card h-100 shadow-sm">
+        <img src="https://plazavea.vteximg.com.br/arquivos/ids/529671-512-512/29986.jpg" class="card-img-top" alt="Detergente Caricia 700 g">
+        <div class="card-body text-center">
+          <h5 class="card-title">Detergente Caricia 700 g</h5>
+          <p class="fw-bold precio">S/ 20.00</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Detergente Caricia 100 g" data-categoria="Detergente Caricia">
+      <div class="card h-100 shadow-sm">
+        <img src="https://plazavea.vteximg.com.br/arquivos/ids/529670-512-512/46398.jpg" class="card-img-top" alt="Detergente Caricia 100 g">
+        <div class="card-body text-center">
+          <h5 class="card-title">Detergente Caricia 100 g</h5>
+          <p class="fw-bold precio">S/ 3.50</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Detergente en Polvo Bolivar Cuidado Total 9kg" data-categoria="Detergente Bolivar">
+      <div class="card h-100 shadow-sm">
+        <img src="https://mercury.vtexassets.com/arquivos/ids/20821099/130955.jpg?v=638830058189000000" class="card-img-top" alt="Detergente en Polvo Bolivar Cuidado Total 9kg">
+        <div class="card-body text-center">
+          <h5 class="card-title">Detergente en Polvo Bolivar Cuidado Total 9kg</h5>
+          <p class="fw-bold precio">S/ 94.00</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Detergente en Polvo Bolivar Cuidado Total 4.2kg" data-categoria="Detergente Bolivar">
+      <div class="card h-100 shadow-sm">
+        <img src="img/bolivar 4.2kg.jpg" class="card-img-top" alt="Detergente en Polvo Bolivar Cuidado Total 4.2kg">
+        <div class="card-body text-center">
+          <h5 class="card-title">Detergente en Polvo Bolivar Cuidado Total 4.2kg</h5>
+          <p class="fw-bold precio">S/ 52.00</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Detergente en Polvo Bolivar Cuidado Total 4kg" data-categoria="Detergente Bolivar">
+      <div class="card h-100 shadow-sm">
+        <img src="img/bolivar 4kg.jpg" class="card-img-top" alt="Detergente en Polvo Bolivar Cuidado Total 4kg">
+        <div class="card-body text-center">
+          <h5 class="card-title">Detergente en Polvo Bolivar Cuidado Total 4kg</h5>
+          <p class="fw-bold precio">S/ 47.00</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Detergente en Polvo Bolivar Cuidado Total Floral 4kg" data-categoria="Detergente Bolivar">
+      <div class="card h-100 shadow-sm">
+        <img src="img/Detergente en Polvo Bolivar Cuidado Total Floral 4kg.jpg" class="card-img-top" alt="Detergente en Polvo Bolivar Cuidado Total Floral 4kg">
+        <div class="card-body text-center">
+          <h5 class="card-title">Detergente en Polvo Bolivar Cuidado Total Floral 4kg</h5>
+          <p class="fw-bold precio">S/ 47.00</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Detergente en Polvo Bolivar Cuidado Total 2.4kg" data-categoria="Detergente Bolivar">
+      <div class="card h-100 shadow-sm">
+        <img src="https://vegaperu.vtexassets.com/arquivos/ids/166981/10087.jpg?v=638596847619400000" class="card-img-top" alt="Detergente en Polvo Bolivar Cuidado Total 2.4kg">
+        <div class="card-body text-center">
+          <h5 class="card-title">Detergente en Polvo Bolivar Cuidado Total 2.4kg</h5>
+          <p class="fw-bold precio">S/ 30.00</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Detergente en Polvo Bolivar Cuidado Total 730g" data-categoria="Detergente Bolivar">
+      <div class="card h-100 shadow-sm">
+        <img src="img/Bolivar Cuidado Total 730g.jpg" class="card-img-top" alt="Detergente en Polvo Bolivar Cuidado Total 730g">
+        <div class="card-body text-center">
+          <h5 class="card-title">Detergente en Polvo Bolivar Cuidado Total 730g</h5>
+          <p class="fw-bold precio">S/ 9.50</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Detergente ARIEL Pro Cuidado Bolsa 8Kg" data-categoria="Detergente Ariel">
+      <div class="card h-100 shadow-sm">
+        <img src="https://plazavea.vteximg.com.br/arquivos/ids/30212782-512-512/20326421.jpg" class="card-img-top" alt="Detergente ARIEL Pro Cuidado Bolsa 8Kg">
+        <div class="card-body text-center">
+          <h5 class="card-title">Detergente ARIEL Pro Cuidado Bolsa 8Kg</h5>
+          <p class="fw-bold precio">S/ 93.00</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Detergente ARIEL Pro Cuidado Bolsa 2.8Kg" data-categoria="Detergente Ariel">
+      <div class="card h-100 shadow-sm">
+        <img src="img/ariel 2.8kg.jpg" class="card-img-top" alt="Detergente ARIEL Pro Cuidado Bolsa 2.8Kg">
+        <div class="card-body text-center">
+          <h5 class="card-title">Detergente ARIEL Pro Cuidado Bolsa 2.8Kg</h5>
+          <p class="fw-bold precio">S/ 48.00</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Detergente ARIEL Pro Cuidado Bolsa 1.8Kg" data-categoria="Detergente Ariel">
+      <div class="card h-100 shadow-sm">
+        <img src="img/ariel 2.8kg.jpg" class="card-img-top" alt="Detergente ARIEL Pro Cuidado Bolsa 1.8Kg">
+        <div class="card-body text-center">
+          <h5 class="card-title">Detergente ARIEL Pro Cuidado Bolsa 1.8Kg</h5>
+          <p class="fw-bold precio">S/ 35.00</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Detergente ARIEL Toque de Downy 1.8Kg" data-categoria="Detergente Ariel">
+      <div class="card h-100 shadow-sm">
+        <img src="img/ariel 1.8kg downy.jpg" class="card-img-top" alt="Detergente ARIEL Toque de Downy 1.8Kg">
+        <div class="card-body text-center">
+          <h5 class="card-title">Detergente ARIEL Toque de Downy 1.8Kg</h5>
+          <p class="fw-bold precio">S/ 35.00</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Detergente ARIEL Pro Cuidado Bolsa 720g" data-categoria="Detergente Ariel">
+      <div class="card h-100 shadow-sm">
+        <img src="img/ariel 2.8kg.jpg" class="card-img-top" alt="Detergente ARIEL Pro Cuidado Bolsa 720g">
+        <div class="card-body text-center">
+          <h5 class="card-title">Detergente ARIEL Pro Cuidado Bolsa 720g</h5>
+          <p class="fw-bold precio">S/ 10.00</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Detergente ARIEL Toque de Downy 720g" data-categoria="Detergente Ariel">
+      <div class="card h-100 shadow-sm">
+        <img src="img/ariel 1.8kg downy.jpg" class="card-img-top" alt="Detergente ARIEL Toque de Downy 720g">
+        <div class="card-body text-center">
+          <h5 class="card-title">Detergente ARIEL Toque de Downy 720g</h5>
+          <p class="fw-bold precio">S/ 10.00</p>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Poett -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Poett 880ml Aroma Floral" data-categoria="Poett">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Poett 880ml Aroma Floral.jpg" class="card-img-top" alt="Poett 880ml Aroma Floral">
+    <div class="card-body text-center">
+      <h5 class="card-title">Poett 880ml Aroma Floral</h5>
+      <p class="fw-bold precio">S/ 3.80</p>
+    </div>
+  </div>
+</div>
+
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Poett 880ml Aroma Lavanda" data-categoria="Poett">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Poett 880ml Aroma Lavanda.jpg" class="card-img-top" alt="Poett 880ml Aroma Lavanda">
+    <div class="card-body text-center">
+      <h5 class="card-title">Poett 880ml Aroma Lavanda</h5>
+      <p class="fw-bold precio">S/ 3.80</p>
+    </div>
+  </div>
+</div>
+
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Poett 880ml Aroma Alegra" data-categoria="Poett">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Poett 880ml Aroma Alegra tu Dia.jpg" class="card-img-top" alt="Poett 880ml Aroma Alegra">
+    <div class="card-body text-center">
+      <h5 class="card-title">Poett 880ml Aroma Alegra tu Dia</h5>
+      <p class="fw-bold precio">S/ 3.80</p>
+    </div>
+  </div>
+</div>
+
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Poett 880ml Aroma Bebé" data-categoria="Poett">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Poett 880ml Aroma Bebé.jpg" class="card-img-top" alt="Poett 880ml Aroma Bebé">
+    <div class="card-body text-center">
+      <h5 class="card-title">Poett 880ml Aroma Bebé</h5>
+      <p class="fw-bold precio">S/ 3.80</p>
+    </div>
+  </div>
+</div>
+
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Poett 880ml Aroma Solo Para Ti" data-categoria="Poett">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Poett 880ml Aroma Solo Para Ti.jpg" class="card-img-top" alt="Poett 880ml Aroma Solo Para Ti">
+    <div class="card-body text-center">
+      <h5 class="card-title">Poett 880ml Aroma Solo Para Ti</h5>
+      <p class="fw-bold precio">S/ 3.80</p>
+    </div>
+  </div>
+</div>
+
+<!-- Limpiatodo Vclean -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Limpiatodo Vclean 900ml Bebé" data-categoria="Limpiatodo Vclean">
+  <div class="card h-100 shadow-sm">
+    <img src="https://vegaperu.vtexassets.com/arquivos/ids/163065/370419.jpg?v=638143185897600000" class="card-img-top" alt="Limpiatodo Vclean 900ml Bebé">
+    <div class="card-body text-center">
+      <h5 class="card-title">Limpiatodo Vclean 900ml Bebé</h5>
+      <p class="fw-bold precio">S/ 3.00</p>
+    </div>
+  </div>
+</div>
+
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Limpiatodo Vclean 900ml Lavanda" data-categoria="Limpiatodo Vclean">
+  <div class="card h-100 shadow-sm">
+    <img src="https://vegaperu.vtexassets.com/arquivos/ids/167396/370418.jpg?v=638624588596900000" class="card-img-top" alt="Limpiatodo Vclean 900ml Lavanda">
+    <div class="card-body text-center">
+      <h5 class="card-title">Limpiatodo Vclean 900ml Lavanda</h5>
+      <p class="fw-bold precio">S/ 3.00</p>
+    </div>
+  </div>
+</div>
+
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Limpiatodo Vclean 900ml Brisa" data-categoria="Limpiatodo Vclean">
+  <div class="card h-100 shadow-sm">
+    <img src="img/vclean-brisa.jpg" class="card-img-top" alt="Limpiatodo Vclean 900ml Brisa">
+    <div class="card-body text-center">
+      <h5 class="card-title">Limpiatodo Vclean 900ml Brisa</h5>
+      <p class="fw-bold precio">S/ 3.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Suavitel -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Suavizante Suavitel 360ml" data-categoria="Suavitel">
+  <div class="card h-100 shadow-sm">
+    <img src="https://corporacionliderperu.com/50860-large_default/suavitel-doy-pack-x-360-ml-fresca-primavera.jpg" class="card-img-top" alt="Suavizante Suavitel 360ml">
+    <div class="card-body text-center">
+      <h5 class="card-title">Suavizante Suavitel 360ml</h5>
+      <p class="fw-bold precio">S/ 4.00</p>
+    </div>
+  </div>
+</div>
+
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Suavizante Suavitel 4.8L Galonera" data-categoria="Suavitel">
+  <div class="card h-100 shadow-sm">
+    <img src="https://vegaperu.vtexassets.com/arquivos/ids/166967/50051.jpg?v=638596839155700000" class="card-img-top" alt="Suavizante Suavitel 4.8L Galonera">
+    <div class="card-body text-center">
+      <h5 class="card-title">Suavizante Suavitel 4.8L Galonera</h5>
+      <p class="fw-bold precio">S/ 41.50</p>
+    </div>
+  </div>
+</div>
+
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Suavizante Suavitel 2.8L Galonera" data-categoria="Suavitel">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Suavizante Suavitel 2.8L Galonera.jpg" class="card-img-top" alt="Suavizante Suavitel 2.8L Galonera">
+    <div class="card-body text-center">
+      <h5 class="card-title">Suavizante Suavitel 2.8L Galonera</h5>
+      <p class="fw-bold precio">S/ 27.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Detergente Patito -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Detergente Patito 640g" data-categoria="Detergente Patito">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Detergente Patito 640g.jpg" class="card-img-top" alt="Detergente Patito 640g">
+    <div class="card-body text-center">
+      <h5 class="card-title">Detergente Patito 640g</h5>
+      <p class="fw-bold precio">S/ 4.50</p>
+    </div>
+  </div>
+</div>
+
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Detergente Patito 140g" data-categoria="Detergente Patito">
+  <div class="card h-100 shadow-sm">
+    <img src="https://plazavea.vteximg.com.br/arquivos/ids/31094223-450-450/20472180.jpg?v=638790501741530000" class="card-img-top" alt="Detergente Patito 140g">
+    <div class="card-body text-center">
+      <h5 class="card-title">Detergente Patito 140g</h5>
+      <p class="fw-bold precio">S/ 1.50</p>
+    </div>
+  </div>
+</div>
+
+<!-- Detergente Marsella 730g -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Detergente Marsella 730g" data-categoria="Detergente Marsella">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Detergente Marsella 730g.jpg" class="card-img-top" alt="Detergente Marsella 730g">
+    <div class="card-body text-center">
+      <h5 class="card-title">Detergente Marsella 730g</h5>
+      <p class="fw-bold precio">S/ 8.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Detergente Opal 730g -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Detergente Opal 730g" data-categoria="Detergente Opal">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Detergente Opal 730g.jpg" class="card-img-top" alt="Detergente Opal 730g">
+    <div class="card-body text-center">
+      <h5 class="card-title">Detergente Opal 730g</h5>
+      <p class="fw-bold precio">S/ 8.50</p>
+    </div>
+  </div>
+</div>
+
+<!-- Poett Aroma Lavanda Galonera -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Poett Aroma Lavanda Galonera" data-categoria="Poett">
+  <div class="card h-100 shadow-sm">
+    <img src="https://wongfood.vtexassets.com/arquivos/ids/684337-800-auto?v=638399865765800000&width=800&height=auto&aspect=true" class="card-img-top" alt="Poett Aroma Lavanda Galonera">
+    <div class="card-body text-center">
+      <h5 class="card-title">Poett Aroma Lavanda Galonera</h5>
+      <p class="fw-bold precio">S/ 12.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Jabón Palmolive 110g Avena y Azúcar Morena -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Jabon Palmolive 110g Avena y Azucar Morena" data-categoria="Jabon Palmolive">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Jabón Palmolive 110g Avena y Azúcar Morena.jpg" class="card-img-top" alt="Jabon Palmolive 110g Avena y Azucar Morena">
+    <div class="card-body text-center">
+      <h5 class="card-title">Jabón Palmolive 110g Avena y Azúcar Morena</h5>
+      <p class="fw-bold precio">S/ 4.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Jabón Palmolive 110g Sandía y Lychee -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Jabon Palmolive 110g Sandia y Lychee" data-categoria="Jabon Palmolive">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Jabón Palmolive 110g Sandía y Lychee.jpg" class="card-img-top" alt="Jabon Palmolive 110g Sandia y Lychee">
+    <div class="card-body text-center">
+      <h5 class="card-title">Jabón Palmolive 110g Sandía y Lychee</h5>
+      <p class="fw-bold precio">S/ 4.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Jabón Palmolive 110g Oliva y Aloe Vera -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Jabon Palmolive 110g Oliva y Aloe Vera" data-categoria="Jabon Palmolive">
+  <div class="card h-100 shadow-sm">
+    <img src="https://www.palmolive.com.pe/content/dam/cp-sites/personal-care/palmolive-latam/redesign-2020/andina/pdp/aloe-y-oliva/palmolive-jabon-en-barra-aloe-y-oliva-front.jpg" class="card-img-top" alt="Jabon Palmolive 110g Oliva y Aloe Vera">
+    <div class="card-body text-center">
+      <h5 class="card-title">Jabón Palmolive 110g Oliva y Aloe Vera</h5>
+      <p class="fw-bold precio">S/ 4.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Jabón Protex 110g Avena + Probióticos -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Jabon Protex 110g Avena + Probioticos" data-categoria="Jabon Protex">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Jabón Protex 110g Avena + Probióticos.jpg" class="card-img-top" alt="Jabon Protex 110g Avena + Probioticos">
+    <div class="card-body text-center">
+      <h5 class="card-title">Jabón Protex 110g Avena + Probióticos</h5>
+      <p class="fw-bold precio">S/ 4.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Jabón Protex 110g Limpieza Profunda -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Jabon Protex 110g Limpieza Profunda" data-categoria="Jabon Protex">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Jabón Protex 110g Limpieza Profunda.jpg" class="card-img-top" alt="Jabon Protex 110g Limpieza Profunda">
+    <div class="card-body text-center">
+      <h5 class="card-title">Jabón Protex 110g Limpieza Profunda</h5>
+      <p class="fw-bold precio">S/ 4.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Jabón Protex 110g Fresh -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Jabon Protex 110g Fresh" data-categoria="Jabon Protex">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Jabón Protex 110g Fresh.jpg" class="card-img-top" alt="Jabon Protex 110g Fresh">
+    <div class="card-body text-center">
+      <h5 class="card-title">Jabón Protex 110g Fresh</h5>
+      <p class="fw-bold precio">S/ 4.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Jabón Protex 110g Herbal -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Jabon Protex 110g Herbal" data-categoria="Jabon Protex">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Jabón Protex 110g Herbal.jpg" class="card-img-top" alt="Jabon Protex 110g Herbal">
+    <div class="card-body text-center">
+      <h5 class="card-title">Jabón Protex 110g Herbal</h5>
+      <p class="fw-bold precio">S/ 4.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Jabón Protex 110g Carbón Detox -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Jabon Protex 110g Carbon Detox" data-categoria="Jabon Protex">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Jabón Protex 110g Carbón Detox.jpg" class="card-img-top" alt="Jabon Protex 110g Carbon Detox">
+    <div class="card-body text-center">
+      <h5 class="card-title">Jabón Protex 110g Carbón Detox</h5>
+      <p class="fw-bold precio">S/ 4.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Jabón Bolívar 190g Cuidado Total -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Jabon Bolivar 190g Cuidado Total" data-categoria="Jabon Bolivar">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Jabón Bolívar 190g Cuidado Total.jpg" class="card-img-top" alt="Jabon Bolivar 190g Cuidado Total">
+    <div class="card-body text-center">
+      <h5 class="card-title">Jabón Bolívar 190g Cuidado Total</h5>
+      <p class="fw-bold precio">S/ 3.30</p>
+    </div>
+  </div>
+</div>
+
+<!-- Jabón Marsella 190g Floral -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Jabon Marsella 190g Floral" data-categoria="Jabon Marsella">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Jabón Marsella 190g Floral.jpg" class="card-img-top" alt="Jabon Marsella 190g Floral">
+    <div class="card-body text-center">
+      <h5 class="card-title">Jabón Marsella 190g Floral</h5>
+      <p class="fw-bold precio">S/ 2.90</p>
+    </div>
+  </div>
+</div>
+
+<!-- Jabón Natural Heno de Pravia 150g -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Jabon Natural Heno de Pravia 150g" data-categoria="Jabon Heno de Pravia">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Jabón Natural Heno de Pravia 150g.jpg" class="card-img-top" alt="Jabon Natural Heno de Pravia 150g">
+    <div class="card-body text-center">
+      <h5 class="card-title">Jabón Natural Heno de Pravia 150g</h5>
+      <p class="fw-bold precio">S/ 6.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Jabón Neko 110g Avena -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Jabon Neko 110g Avena" data-categoria="Jabon Neko">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Jabón Neko 110g Avena.jpg" class="card-img-top" alt="Jabon Neko 110g Avena">
+    <div class="card-body text-center">
+      <h5 class="card-title">Jabón Neko 110g Avena</h5>
+      <p class="fw-bold precio">S/ 4.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Jabón Neko 110g Extra Protección -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Jabon Neko 110g Extra Proteccion" data-categoria="Jabon Neko">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Jabón Neko 110g Extra Protección.jpg" class="card-img-top" alt="Jabon Neko 110g Extra Proteccion">
+    <div class="card-body text-center">
+      <h5 class="card-title">Jabón Neko 110g Extra Protección</h5>
+      <p class="fw-bold precio">S/ 4.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Shampoo Sedal Zero Caspa 340ml -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Shampoo Sedal Zero Caspa 340ml" data-categoria="Shampoo Sedal">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Shampoo Sedal Zero Caspa 340ml.jpg" class="card-img-top" alt="Shampoo Sedal Zero Caspa 340ml">
+    <div class="card-body text-center">
+      <h5 class="card-title">Shampoo Sedal Zero Caspa 340ml</h5>
+      <p class="fw-bold precio">S/ 13.50</p>
+    </div>
+  </div>
+</div>
+
+<!-- Shampoo Sedal Duo 340ml -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Shampoo Sedal Duo 340ml" data-categoria="Shampoo Sedal">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Shampoo Sedal Duo 340ml.jpg" class="card-img-top" alt="Shampoo Sedal Duo 340ml">
+    <div class="card-body text-center">
+      <h5 class="card-title">Shampoo Sedal Duo 340ml</h5>
+      <p class="fw-bold precio">S/ 14.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Poett Aroma M-P Galonera -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Poett Aroma M-P Galonera" data-categoria="Poett">
+  <div class="card h-100 shadow-sm">
+    <img src="https://wongfood.vtexassets.com/arquivos/ids/684395/Limpiador-Poett-M-sica-en-Primavera-3-8L-2-84986766.jpg?v=638399865965800000" class="card-img-top" alt="Poett Aroma M-P Galonera">
+    <div class="card-body text-center">
+      <h5 class="card-title">Poett Aroma M-P Galonera</h5>
+      <p class="fw-bold precio">S/ 12.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Poett Aroma Alegra TD Galonera -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Poett Aroma Alegra TD Galonera" data-categoria="Poett">
+  <div class="card h-100 shadow-sm">
+    <img src="https://wongfood.vtexassets.com/arquivos/ids/684346/Limpiador-Poett-Alegra-tu-D-a-3-8L-2-214271657.jpg?v=638399865794330000" class="card-img-top" alt="Poett Aroma Alegra TD Galonera">
+    <div class="card-body text-center">
+      <h5 class="card-title">Poett Aroma Alegra Tu Dia Galonera</h5>
+      <p class="fw-bold precio">S/ 12.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Lejía Clorox Galonera -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Lejia Clorox Galonera" data-categoria="Lejia">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Lejía Clorox Galonera.jpg" class="card-img-top" alt="Lejia Clorox Galonera">
+    <div class="card-body text-center">
+      <h5 class="card-title">Lejía Clorox Galonera</h5>
+      <p class="fw-bold precio">S/ 10.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Lejía de Color Clorox Galonera -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Lejia de Color Clorox Galonera" data-categoria="Lejia">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Lejía de Color Clorox Galonera.jpg" class="card-img-top" alt="Lejia de Color Clorox Galonera">
+    <div class="card-body text-center">
+      <h5 class="card-title">Lejía de Color Clorox Galonera</h5>
+      <p class="fw-bold precio">S/ 39.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Lejía Liguria Galonera -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Lejia Liguria Galonera" data-categoria="Lejia">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Lejía Liguria Galonera.jpg" class="card-img-top" alt="Lejia Liguria Galonera">
+    <div class="card-body text-center">
+      <h5 class="card-title">Lejía Liguria Galonera</h5>
+      <p class="fw-bold precio">S/ 9.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Lejía Vclean Galonera -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Lejia Vclean Galonera" data-categoria="Lejia">
+  <div class="card h-100 shadow-sm">
+    <img src="https://vegaperu.vtexassets.com/arquivos/ids/158607/7756727000962.jpg?v=637660221626130000" class="card-img-top" alt="Lejia Vclean Galonera">
+    <div class="card-body text-center">
+      <h5 class="card-title">Lejía Vclean Galonera</h5>
+      <p class="fw-bold precio">S/ 9.50</p>
+    </div>
+  </div>
+</div>
+
+<!-- Suavizante Suavitel 2.3 L -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Suavizante Suavitel 2.3 L" data-categoria="Suavizante">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Suavizante Suavitel 2.3 L.jpg" class="card-img-top" alt="Suavizante Suavitel 2.3 L">
+    <div class="card-body text-center">
+      <h5 class="card-title">Suavizante Suavitel 2.3 L</h5>
+      <p class="fw-bold precio">S/ 22.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Sapolio Spray Potpourri de Flores -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Sapolio Spray Potpourri de Flores" data-categoria="Aromatizante">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Sapolio Spray Potpourri de Flores.jpg" class="card-img-top" alt="Sapolio Spray Potpourri de Flores">
+    <div class="card-body text-center">
+      <h5 class="card-title">Sapolio Spray Potpourri de Flores</h5>
+      <p class="fw-bold precio">S/ 7.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Sapolio Spray Jardin de Rosas -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Sapolio Spray Jardin de Rosas" data-categoria="Aromatizante">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Sapolio Spray Jardin de Rosas.jpg" class="card-img-top" alt="Sapolio Spray Jardin de Rosas">
+    <div class="card-body text-center">
+      <h5 class="card-title">Sapolio Spray Jardin de Rosas</h5>
+      <p class="fw-bold precio">S/ 7.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Vanish Blanco en Polvo 100g -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Vanish Blanco en Polvo 100g" data-categoria="Vanish">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Vanish Blanco en Polvo 100g.jpg" class="card-img-top" alt="Vanish Blanco en Polvo 100g">
+    <div class="card-body text-center">
+      <h5 class="card-title">Vanish Blanco en Polvo 100g</h5>
+      <p class="fw-bold precio">S/ 4.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Vanish Color en Polvo 100g -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Vanish Color en Polvo 100g" data-categoria="Vanish">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Vanish Color en Polvo 100g.jpg" class="card-img-top" alt="Vanish Color en Polvo 100g">
+    <div class="card-body text-center">
+      <h5 class="card-title">Vanish Color en Polvo 100g</h5>
+      <p class="fw-bold precio">S/ 4.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Vanish Blanco Liquido 300ml -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Vanish Blanco Liquido 300ml" data-categoria="Vanish">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Vanish Blanco Liquido 300ml.jpg" class="card-img-top" alt="Vanish Blanco Liquido 300ml">
+    <div class="card-body text-center">
+      <h5 class="card-title">Vanish Blanco Liquido 300ml</h5>
+      <p class="fw-bold precio">S/ 4.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Vanish Color Liquido 300ml -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Vanish Color Liquido 300ml" data-categoria="Vanish">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Vanish Color Liquido 300ml.jpg" class="card-img-top" alt="Vanish Color Liquido 300ml">
+    <div class="card-body text-center">
+      <h5 class="card-title">Vanish Color Liquido 300ml</h5>
+      <p class="fw-bold precio">S/ 4.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Vanish Frasco Color 900g -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Vanish Frasco Color 900g" data-categoria="Vanish">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Vanish Frasco Color 900g.jpg" class="card-img-top" alt="Vanish Frasco Color 900g">
+    <div class="card-body text-center">
+      <h5 class="card-title">Vanish Frasco Color 900g</h5>
+      <p class="fw-bold precio">S/ 51.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Vanish Frasco Blanco 900g -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Vanish Frasco Blanco 900g" data-categoria="Vanish">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Vanish Frasco Blanco 900g.jpg" class="card-img-top" alt="Vanish Frasco Blanco 900g">
+    <div class="card-body text-center">
+      <h5 class="card-title">Vanish Frasco Blanco 900g</h5>
+      <p class="fw-bold precio">S/51.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Lejia Clorox 819ml -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Lejia Clorox 819ml" data-categoria="Lejia Clorox">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Lejia Clorox 819ml.jpg" class="card-img-top" alt="Lejia Clorox 819ml">
+    <div class="card-body text-center">
+      <h5 class="card-title">Lejia Clorox 819ml</h5>
+      <p class="fw-bold precio">S/ 2.30</p>
+    </div>
+  </div>
+</div>
+
+<!-- Lejia Clorox 636ml -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Lejia Clorox 636ml" data-categoria="Lejia Clorox">
+  <div class="card h-100 shadow-sm">
+    <img src="img7Lejia Clorox 636ml.jpg" class="card-img-top" alt="Lejia Clorox 636ml">
+    <div class="card-body text-center">
+      <h5 class="card-title">Lejia Clorox 636ml</h5>
+      <p class="fw-bold precio">S/ 2.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Lejia Clorox Color 580ml -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Lejia Clorox Color 580ml" data-categoria="Lejia Clorox">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Lejia Clorox Color 580ml.jpg" class="card-img-top" alt="Lejia Clorox Color 580ml">
+    <div class="card-body text-center">
+      <h5 class="card-title">Lejia Clorox Color 580ml</h5>
+      <p class="fw-bold precio">S/ 4.10</p>
+    </div>
+  </div>
+</div>
+
+<!-- Lejia Clorox Blanco 580ml -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Lejia Clorox Blanco 580ml" data-categoria="Lejia Clorox">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Lejia Clorox Blanco 580ml.jpg" class="card-img-top" alt="Lejia Clorox Blanco 580ml">
+    <div class="card-body text-center">
+      <h5 class="card-title">Lejia Clorox Blanco 580ml</h5>
+      <p class="fw-bold precio">S/ 4.10</p>
+    </div>
+  </div>
+</div>
+
+<!-- Lejia Clorox 319ml -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Lejia Clorox 319ml" data-categoria="Lejia Clorox">
+  <div class="card h-100 shadow-sm">
+    <img src="img7Lejia Clorox 319ml.jpg" class="card-img-top" alt="Lejia Clorox 319ml">
+    <div class="card-body text-center">
+      <h5 class="card-title">Lejia Clorox 319ml</h5>
+      <p class="fw-bold precio">S/ 1.30</p>
+    </div>
+  </div>
+</div>
+
+<!-- Insecticida Sapolio Moscas -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Insecticida Sapolio Moscas" data-categoria="Insecticida Sapolio">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Insecticida Sapolio Moscas.jpg" class="card-img-top" alt="Insecticida Sapolio Moscas">
+    <div class="card-body text-center">
+      <h5 class="card-title">Insecticida Sapolio Moscas</h5>
+      <p class="fw-bold precio">S/ 8.50</p>
+    </div>
+  </div>
+</div>
+
+<!-- Limpia Vidrio Vclean 650ml -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Limpia Vidrio Vclean 650ml" data-categoria="Limpieza Vclean">
+  <div class="card h-100 shadow-sm">
+    <img src="img/Limpia Vidrio Vclean 650ml.jpg" class="card-img-top" alt="Limpia Vidrio Vclean 650ml">
+    <div class="card-body text-center">
+      <h5 class="card-title">Limpia Vidrio Vclean 650ml</h5>
+      <p class="fw-bold precio">S/ 0.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Harpic Lavanda 750ml -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Harpic Lavanda 750ml" data-categoria="Harpic">
+  <div class="card h-100 shadow-sm">
+    <img src="https://plazavea.vteximg.com.br/arquivos/ids/22717351-450-450/image.jpg" class="card-img-top" alt="Harpic Lavanda 750ml">
+    <div class="card-body text-center">
+      <h5 class="card-title">Harpic Lavanda 750ml</h5>
+      <p class="fw-bold precio">S/ 0.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Harpic Original 750ml -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Harpic Original 750ml" data-categoria="Harpic">
+  <div class="card h-100 shadow-sm">
+    <img src="https://plazavea.vteximg.com.br/arquivos/ids/22717353-450-450/image.jpg" class="card-img-top" alt="Harpic Original 750ml">
+    <div class="card-body text-center">
+      <h5 class="card-title">Harpic Original 750ml</h5>
+      <p class="fw-bold precio">S/ 0.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Sapolio Antihongos 650ml -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Sapolio Antihongos 650ml" data-categoria="Sapolio">
+  <div class="card h-100 shadow-sm">
+    <img src="https://plazavea.vteximg.com.br/arquivos/ids/20502708-450-450/image.jpg" class="card-img-top" alt="Sapolio Antihongos 650ml">
+    <div class="card-body text-center">
+      <h5 class="card-title">Sapolio Antihongos 650ml</h5>
+      <p class="fw-bold precio">S/ 0.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Papel Suave 24 Rollos -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Papel Suave 24 Rollos" data-categoria="Papel Higienico">
+  <div class="card h-100 shadow-sm">
+    <img src="https://plazavea.vteximg.com.br/arquivos/ids/22715250-450-450/image.jpg" class="card-img-top" alt="Papel Suave 24 Rollos">
+    <div class="card-body text-center">
+      <h5 class="card-title">Papel Suave 24 Rollos</h5>
+      <p class="fw-bold precio">S/ 0.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Papel Suave Verde x 4 Plancha -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Papel Suave Verde x 4 Plancha" data-categoria="Papel Higienico">
+  <div class="card h-100 shadow-sm">
+    <img src="https://plazavea.vteximg.com.br/arquivos/ids/22715246-450-450/image.jpg" class="card-img-top" alt="Papel Suave Verde x 4 Plancha">
+    <div class="card-body text-center">
+      <h5 class="card-title">Papel Suave Verde x 4 Plancha</h5>
+      <p class="fw-bold precio">S/ 0.00</p>
+    </div>
+  </div>
+</div>
+
+<!-- Jabon Liquido Aval Lavanda 5L -->
+<div class="col-6 col-md-4 col-lg-3 producto" data-nombre="Jabon Liquido Aval Lavanda 5L" data-categoria="Jabon Liquido">
+  <div class="card h-100 shadow-sm">
+    <img src="https://plazavea.vteximg.com.br/arquivos/ids/20472182-450-450/20237692.jpg" class="card-img-top" alt="Jabon Liquido Aval Lavanda 5L">
+    <div class="card-body text-center">
+      <h5 class="card-title">Jabon Liquido Aval Lavanda 5L</h5>
+      <p class="fw-bold precio">S/ 0.00</p>
+    </div>
+  </div>
+</div>
+
+
+</div>
+</div>
+<nav>
+  <ul id="pagination-bottom" class="pagination justify-content-center mt-5 mb-5"></ul>
+</nav>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Script propio -->
+<script src="script.js"></script>
+</body>
+</html>
